@@ -26,7 +26,7 @@
     ```
   * 新しくブランチを作成（必須ではないがやってほしい）
     ```
-    git checkout dev
+    git checkout -b dev
     ```
   * フォルダを移動する
     ```
