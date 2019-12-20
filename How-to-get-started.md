@@ -24,6 +24,10 @@
     ```
     git clone https://github.com/6f-fiber-group/data-analysis.git
     ```
+  * ライブラリインストール
+    ```
+    pip install -r requirements.txt
+    ```
   * 新しくブランチを作成（必須ではないがやってほしい）
     ```
     git checkout dev
